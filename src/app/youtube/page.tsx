@@ -191,6 +191,7 @@ export default function YoutubePage() {
                   playsInline
                   poster={video.thumbnail}
                   preload="metadata"
+                  // @ts-expect-error referrerPolicy no está en los tipos de React para video
                   referrerPolicy="no-referrer"
                 >
                   <source src={video.currentUrl} type="video/mp4" />
